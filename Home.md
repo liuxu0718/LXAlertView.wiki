@@ -1,1 +1,1 @@
-Welcome to the PSAlertView wiki!
+Welcome to the LXAlertView wiki!
